@@ -40,7 +40,7 @@
     "@arco-design/color": "^0.4.0",
     "b-tween": "^0.3.3",
     "b-validate": "^1.5.3",
-    "compute-scroll-into-view": "^3.1.1",
+    "compute-scroll-into-view": "^4.0.0",
     "dayjs": "^1.11.21",
     "number-precision": "^1.6.0",
     "resize-observer-polyfill": "^1.5.1",
